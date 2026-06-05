@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+db.json
+*.log
+__pycache__/
+*.pyc
+node_modules/
+public/
+.deploy*/
+_multiconfig.yml
