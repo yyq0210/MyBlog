@@ -26,6 +26,6 @@
     "hexo-server": "^3.0.0",
     "hexo-theme-landscape": "^1.0.0",
     "hexo-theme-redefine": "^2.9.0",
-    "katex": "^0.17.0"
+    "katex": "^0.18.3"
   }
 }
